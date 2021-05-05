@@ -3,14 +3,14 @@ An enterprise budget is a listing of all estimated income and expenses associate
 (source:https://rnrinag.uwagec.org/RnR%20Section%202/Enterprise%20Budgeting.pdf)
 
 ## How to estimate?
-### Gross Margin [Birr/ha] = Revenues  - Variable Costs [Birr/ha] - Fixed Costs [Birr/ha]
+### Gross Margin [Birr/ha] = Revenues  - Variable Costs - Fixed Costs
 where 
 - Revenues [Birr/ha] = Yield [kg/ha] * Crop Price [Birr/kg]
 - Variable costs for fertilizer [Birr/ha] = N Fertilizer amount [N kg/ha] * cost [Birr/N kg]
-- Variable costs for seed purchase [Birr/ha]
-
-*note: Other variable costs [Birr/ha] may include pesticide, insurance, labor etc.
-       Fixed costs [Birr/ha] may include interests for land, machinery etc.
+- Variable costs for seed purchase [Birr/ha] 
+  ==> Note: careful with unit. It needs to be estimated based on planting density, seed germination percentage and purchasing price (e.g., Birr/kg)
+- Other variable costs [Birr/ha] may include pesticide, insurance, labor etc.
+- Fixed costs [Birr/ha] may include interests for land, machinery etc.
 
 ### Unit
 - CropPrice[Birr/kg]
