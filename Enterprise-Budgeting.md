@@ -12,13 +12,6 @@ where
 - Other variable costs [Birr/ha] may include pesticide, insurance, labor etc.
 - Fixed costs [Birr/ha] may include interests for land, machinery etc.
 
-### Unit
-- CropPrice[Birr/kg]
-- NFertCost[Birr/N kg]
-- SeedCost [Birr/kg]
-- OtherVariableCosts[Birr/ha]
-- FixedCosts[Birr/ha]
-
 ###Reference
 1) Seed cost: the price of hybrid maize seed from the MOA was about 600 Birr/100 kg compared to 50-80 Birr/100 kg for local maize seed purchased in the local market (Birr 7 = US$ 1). (source:https://ufdcimages.uflib.ufl.edu/UF/00/07/75/45/00001/WOromiaEth.pdf)
 2) Ethiopia Maize price
